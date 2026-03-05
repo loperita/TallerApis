@@ -1,0 +1,99 @@
+/* Estilos generales y fondo de la página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%); /* Fondo azul degradado */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tarjeta principal de la aplicación */
+.weather-app {
+    background-color: white;
+    width: 350px;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Buscador (Input y Botón) */
+.search-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f0f4f8;
+    font-size: 16px;
+    outline: none;
+    transition: background-color 0.3s;
+}
+
+.search-box input:focus {
+    background-color: #e2e8f0;
+}
+
+.search-box button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: #9face6;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.search-box button:hover {
+    background-color: #74ebd5;
+    transform: scale(1.05);
+}
+
+/* Área de resultados del clima */
+.weather-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.weather-result img {
+    width: 120px;
+    /* Si no hay imagen, no ocupará espacio vacío */
+    display: none; 
+}
+
+.temp {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #333;
+    margin: 10px 0;
+}
+
+.city {
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #888;
+    text-transform: capitalize;
+}
+
+.error-msg {
+    color: #ff4d4d;
+    font-weight: bold;
+    margin-top: 20px;
+}

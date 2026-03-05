@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokédex Básico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pokedex">
+        <div class="luces">
+            <div class="luz-principal"></div>
+            <div class="luz-pequena rojo"></div>
+            <div class="luz-pequena amarillo"></div>
+            <div class="luz-pequena verde"></div>
+        </div>
+
+        <div class="pantalla-borde">
+            <div class="pantalla" id="pantalla-pokemon">
+                <p>Esperando búsqueda...</p>
+            </div>
+        </div>
+
+        <div class="controles">
+            <input type="text" id="nombre-pokemon" placeholder="Ej. snorlax">
+            <button onclick="buscarPokemon()">BUSCAR</button>
+        </div>
+    </div>
+<script src="app.js"></script>
+</body>
+</html>

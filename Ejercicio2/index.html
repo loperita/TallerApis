@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App del Clima</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-app">
+        <div class="search-box">
+            <input type="text" id="ciudad" placeholder="Ingresa una ciudad...">
+            <button onclick="buscarClima()">🔍</button>
+        </div>
+        
+        <div class="weather-result" id="resultado-clima">
+            <h2 style="color: #a0a0a0; font-size: 1.2rem; margin-top: 40px;">El clima aparecerá aquí</h2>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
